@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Users/User/Desktop/Archivos de clase/Nuevo Curso React/ToDoMachine/curso-react-intro/build/static/css/main.497496ad.css",
+    "main.js": "/Users/User/Desktop/Archivos de clase/Nuevo Curso React/ToDoMachine/curso-react-intro/build/static/js/main.44b8707e.js",
+    "index.html": "/Users/User/Desktop/Archivos de clase/Nuevo Curso React/ToDoMachine/curso-react-intro/build/index.html",
+    "main.497496ad.css.map": "/Users/User/Desktop/Archivos de clase/Nuevo Curso React/ToDoMachine/curso-react-intro/build/static/css/main.497496ad.css.map",
+    "main.44b8707e.js.map": "/Users/User/Desktop/Archivos de clase/Nuevo Curso React/ToDoMachine/curso-react-intro/build/static/js/main.44b8707e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.497496ad.css",
+    "static/js/main.44b8707e.js"
+  ]
+}
